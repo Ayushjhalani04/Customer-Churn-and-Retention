@@ -1,7 +1,7 @@
 # Customer Churn & Retention Dashboard
 
 An interactive Streamlit app to analyze churn, visualize retention trends, and predict attrition for single customers and bulk CSV uploads using a trained Random Forest model.
-
+For checking live work, click - [Launch Streamlit App](https://share.streamlit.io/shivansh/project/main/app.py)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange)
